@@ -1,8 +1,7 @@
-# Práctica: Despliegue de un directorio ligero LDAP
+# Práctica: Despliegue de un directorio LDAP
 
 **Alumno:** Alfonso Pizarro
 **Dominio:** `daw2.com`
-**Sistema:** Ubuntu Server 26.04 en VirtualBox
 
 ## Índice
 
