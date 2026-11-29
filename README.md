@@ -1,7 +1,6 @@
 # Práctica: Despliegue de un directorio LDAP
 
 **Alumno:** Alfonso Pizarro
-**Dominio:** `daw2.com`
 
 ## Índice
 
