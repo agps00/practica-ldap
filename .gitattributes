@@ -1,5 +1,0 @@
-# Los scripts de Bash deben tener finales de línea de Linux (LF)
-*.sh   text eol=lf
-*.ldif text eol=lf
-*.conf text eol=lf
-.env*  text eol=lf
