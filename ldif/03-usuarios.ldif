@@ -1,0 +1,49 @@
+# Usuarios POSIX (inetOrgPerson + posixAccount)
+# PLANTILLA: los valores HASH_... se sustituyen en la VM por la salida de
+# slappasswd. La versión con hashes reales NO se sube al repositorio.
+# Carga: ldapadd -x -D "cn=admin,dc=daw2,dc=com" -W -f 03-usuarios.ldif
+
+dn: uid=profesor,ou=profesores,dc=daw2,dc=com
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: posixAccount
+cn: Profesor DAW2
+givenName: Profesor
+sn: DAW2
+uid: profesor
+mail: profesor@daw2.com
+uidNumber: 20000
+gidNumber: 10000
+homeDirectory: /home/profesor
+loginShell: /bin/bash
+userPassword: HASH_PROFESOR
+
+dn: uid=alumno1,ou=alumnos,dc=daw2,dc=com
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: posixAccount
+cn: Alfonso Pizarro
+givenName: Alfonso
+sn: Pizarro
+uid: alumno1
+mail: alumno1@daw2.com
+uidNumber: 20001
+gidNumber: 10001
+homeDirectory: /home/alumno1
+loginShell: /bin/bash
+userPassword: HASH_ALUMNO1
+
+dn: uid=alumno2,ou=alumnos,dc=daw2,dc=com
+objectClass: top
+objectClass: inetOrgPerson
+objectClass: posixAccount
+cn: Pepito Perez
+givenName: Pepito
+sn: Perez
+uid: alumno2
+mail: alumno2@daw2.com
+uidNumber: 20002
+gidNumber: 10001
+homeDirectory: /home/alumno2
+loginShell: /bin/bash
+userPassword: HASH_ALUMNO2

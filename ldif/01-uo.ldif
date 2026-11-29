@@ -1,0 +1,16 @@
+# Unidades organizativas del dominio daw2.com
+
+dn: ou=profesores,dc=daw2,dc=com
+objectClass: top
+objectClass: organizationalUnit
+ou: profesores
+
+dn: ou=alumnos,dc=daw2,dc=com
+objectClass: top
+objectClass: organizationalUnit
+ou: alumnos
+
+dn: ou=grupos,dc=daw2,dc=com
+objectClass: top
+objectClass: organizationalUnit
+ou: grupos

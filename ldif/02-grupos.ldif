@@ -1,0 +1,18 @@
+# Grupos POSIX. memberUid indica qué usuarios pertenecen al grupo
+# (lo usan getent group y la aplicación web para listar los grupos).
+# Carga: ldapadd -x -D "cn=admin,dc=daw2,dc=com" -W -f 02-grupos.ldif
+
+dn: cn=profesores,ou=grupos,dc=daw2,dc=com
+objectClass: top
+objectClass: posixGroup
+cn: profesores
+gidNumber: 10000
+memberUid: profesor
+
+dn: cn=alumnos,ou=grupos,dc=daw2,dc=com
+objectClass: top
+objectClass: posixGroup
+cn: alumnos
+gidNumber: 10001
+memberUid: alumno1
+memberUid: alumno2
